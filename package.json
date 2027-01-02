@@ -33,7 +33,7 @@
     "clsx": "^2.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-redux": "^9.3.2",
+    "react-redux": "^9.3.3",
     "react-router": "^8.5.5",
     "redux": "5.0.1"
   },
@@ -51,8 +51,8 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitejs/plugin-react": "^6.4.0",
     "@vitejs/plugin-react-swc": "^4.3.3",
@@ -73,7 +73,7 @@
     "serve": "^14.2.8",
     "tailwindcss": "^4.3.5",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "volta": {
